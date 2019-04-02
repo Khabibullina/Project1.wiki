@@ -6,6 +6,7 @@
 #Хабибуллина Гульсум Рамилевна [mailto:khabibullina.gulsum@gmail.ru]
 = Пример работы программы =
 '''<u>Окно вывода программы:</u>'''
+
 <br/>[[https://pp.userapi.com/c845220/v845220160/1e3a44/Q-XQpozEKSY.jpg]]
 <br/>'''<u>Код программы:</u>'''
 <br/><source lang=php>
