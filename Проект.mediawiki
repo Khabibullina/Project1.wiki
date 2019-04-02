@@ -1,13 +1,53 @@
 = Основная информация о проекте =
 == Описание проекта ==
-== Участники проекта ==
+Основой данного проекта является программный код вывода фамилий.
+<br/>В качестве языка программирования был выбран '''''язык Java'''''. Среда разработки - ''Eclipse''.
+== Участники ==
 #Хабибуллина Гульсум Рамилевна [mailto:khabibullina.gulsum@gmail.ru]
-#Сафетдинова Элина Ильдаровна [mailto:safetdinova.elina@yandex.ru]
-#Лобанова Марина Александровна [mailto:marina-lobanova-97@mail.ru]
-#Халисова Алина Ураловна [mailto:khalisova97@mail.ru]
-#Фаттахова Ляйсан Фанилевна [mailto:lesjoker@yandex.ru]
-#Багаутдинова Динара Фагитовна [mailto:dinarakickboxing@gmail.ru]
-= Уровень 3 =
-= Уровень 4 =
-= Уровень 5 =
+= Пример работы программы =
+'''<u>Окно вывода программы:</u>'''
+<br/>[[https://pp.userapi.com/c845220/v845220160/1e3a44/Q-XQpozEKSY.jpg]]
+<br/>'''<u>Код программы:</u>'''
+<br/><source lang=php>
+public class Names {
+	public static void main(String[] args) {
+		System.out.println("Khabibullina");
+		System.out.println("Lobanova");
+		System.out.println("Safetdinova");
+		System.out.println("Khalisova");
+		System.out.println("Bagautdinova");
+		System.out.println("Fattahova");
+	}
+}
+</source>
+= Фамилии =
+{|class="wikitable"
+|+Таблица
+! style="text-align:left;"| ФИО
+! Почта
+|-
+!Хабибуллина Г.Р.
+|[mailto:khabibullina.gulsum@gmail.ru]
+|-
+!Сафетдинова Э.И.
+|[mailto:safetdinova.elina@yandex.ru]
+|-
+!Лобанова М.А.
+|[mailto:marina-lobanova-97@mail.ru]
+|-
+!Халисова А.У.
+| [mailto:khalisova97@mail.ru]
+|-
+|}
+= Язык программирования Java =
+'''''Java - это'''''
+<br/>''Объектно-ориентированный язык программирования, разработанный компанией Sun Microsystems (в последующем приобретённой компанией Oracle). Приложения Java обычно транслируются в специальный байт-код, поэтому они могут работать на любой компьютерной архитектуре с помощью виртуальной Java-машины. Дата официального выпуска — 23 мая 1995 года. На 2019 год Java — один из самых популярных языков программирования.''
+== 3 шага в программировании ==
+Чтобы создать работающую программу на Java необходимо пройти через три следующих шага:
+*Написать программу на Java и сохранить ее на диск.
+*Выполнить компиляцию программы, чтобы перевести ее с языка Java в специальный байт-­код, который понимает виртуальная машина JVM.
+*Запустить программу.
 = Список источников =
+#[[MediaWiki|https://www.mediawiki.org/wiki/MediaWiki]]
+#[[Основы языка программирования Java|https://www.fandroid.info/tutorial-po-osnovam-yazyka-programmirovaniya-java-dlya-nachinayushhih/]]
+#[[Справка GitHub|https://help.github.com/en]]
